@@ -28,7 +28,7 @@
 | 主食 | `staples/` |
 | 小吃 | `snacks/` |
 | 甜品 | `desserts/` |
-| 饮品 | `drinks/` 下的 `fruit-tea/`、`juices/`、`coffee/`、`cocoa/`、`milkshakes/`、`milk-tea/`、`soda/`、`herbal-drinks/` |
+| 饮品 | `drinks/` 下的 `fruit-tea/`、`juices/`、`cocktails/`、`coffee/`、`cocoa/`、`milkshakes/`、`milk-tea/`、`soda/`、`herbal-drinks/` |
 | 基础处理 | `basics/` 下的 `condiments/`（酱料）、`sauces/`（酱汁）、`dry-seasonings/`（干料）、`syrups/`（糖浆）、`prep/`（预处理） |
 
 ## 文件格式

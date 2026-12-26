@@ -32,6 +32,8 @@
       id: fruit-tea
     - name: 果蔬汁
       id: juices
+    - name: 鸡尾酒
+      id: cocktails
     - name: 咖啡
       id: coffee
     - name: 可可
